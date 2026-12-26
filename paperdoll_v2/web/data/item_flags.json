@@ -70,7 +70,13 @@
     "302": {
       "effect": true
     },
+    "306": {
+      "motion": true
+    },
     "325": {
+      "motion": true
+    },
+    "335": {
       "motion": true
     },
     "61": {
@@ -237,6 +243,9 @@
     "1161": {
       "motion": true
     },
+    "1171": {
+      "motion": true
+    },
     "1183": {
       "motion": true
     },
@@ -371,6 +380,9 @@
       "motion": true
     },
     "1302": {
+      "motion": true
+    },
+    "1307": {
       "motion": true
     },
     "1310": {
@@ -1054,6 +1066,9 @@
     "2323": {
       "motion": true
     },
+    "2326": {
+      "motion": true
+    },
     "2327": {
       "motion": true
     },
@@ -1066,6 +1081,9 @@
     "2344": {
       "effect": true,
       "motion": true
+    },
+    "2345": {
+      "effect": true
     },
     "2347": {
       "motion": true
@@ -1283,6 +1301,9 @@
     "2668": {
       "motion": true
     },
+    "2669": {
+      "motion": true
+    },
     "2679": {
       "motion": true
     },
@@ -1412,6 +1433,9 @@
     "2840": {
       "motion": true
     },
+    "2842": {
+      "motion": true
+    },
     "2844": {
       "motion": true
     },
@@ -1442,10 +1466,28 @@
     "2887": {
       "motion": true
     },
+    "2888": {
+      "motion": true
+    },
     "2892": {
       "motion": true
     },
+    "2893": {
+      "motion": true
+    },
+    "2894": {
+      "motion": true
+    },
     "2897": {
+      "motion": true
+    },
+    "2943": {
+      "motion": true
+    },
+    "2950": {
+      "motion": true
+    },
+    "2968": {
       "motion": true
     },
     "311": {
@@ -1515,6 +1557,9 @@
       "motion": true
     },
     "422": {
+      "motion": true
+    },
+    "424": {
       "motion": true
     },
     "431": {

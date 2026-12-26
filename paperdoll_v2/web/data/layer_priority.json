@@ -14,6 +14,9 @@
         "5": 301
       }
     },
+    "ACCESSORY_Awakening_Grimoire": {
+      "default": 453
+    },
     "ACCESSORY_BELL_PIGEON": {
       "default": 480
     },
@@ -105,6 +108,18 @@
       },
       "ignore_riding": true
     },
+    "ACCESSORY_C_Airy_Feather_Long_BD": {
+      "default": 150
+    },
+    "ACCESSORY_C_Airy_Feather_Long_RBD": {
+      "default": 150
+    },
+    "ACCESSORY_C_Airy_Feather_Long_RSV": {
+      "default": 150
+    },
+    "ACCESSORY_C_Airy_Feather_Long_SV": {
+      "default": 150
+    },
     "ACCESSORY_C_Airy_Two_Side_Up_BD": {
       "default": 150
     },
@@ -195,6 +210,9 @@
     "ACCESSORY_C_Bell_Cat_Hair": {
       "default": 150
     },
+    "ACCESSORY_C_Bell_Cat_Hair_N": {
+      "default": 150
+    },
     "ACCESSORY_C_Berner_Mini": {
       "default": 450,
       "directions": {
@@ -249,6 +267,9 @@
       "default": 100
     },
     "ACCESSORY_C_Blink_Eyes_Halloween": {
+      "default": 100
+    },
+    "ACCESSORY_C_Blink_Eyes_Holynight": {
       "default": 100
     },
     "ACCESSORY_C_Blink_Eyes_Rigel": {
@@ -346,6 +367,9 @@
     "ACCESSORY_C_Cat_Whisper_Cloth": {
       "default": 194
     },
+    "ACCESSORY_C_Celine_Long_Hair": {
+      "default": 143
+    },
     "ACCESSORY_C_Cha_Ex_Twin": {
       "default": 150
     },
@@ -402,6 +426,10 @@
         "4": 400,
         "5": 400
       }
+    },
+    "ACCESSORY_C_Cozy_Fireplace": {
+      "default": -300,
+      "ignore_riding": true
     },
     "ACCESSORY_C_Debris_Mini": {
       "default": 450,
@@ -470,6 +498,9 @@
         "5": 403
       },
       "ignore_riding": true
+    },
+    "ACCESSORY_C_Evilspirit_Gloves": {
+      "default": 301
     },
     "ACCESSORY_C_Exotic_Bob_L_LB": {
       "default": 150
@@ -553,7 +584,13 @@
     "ACCESSORY_C_Fairy_Long_YL": {
       "default": 150
     },
+    "ACCESSORY_C_Feather_Hair": {
+      "default": 150
+    },
     "ACCESSORY_C_Feather_Hair_BD": {
+      "default": 150
+    },
+    "ACCESSORY_C_Feather_Hair_BDP": {
       "default": 150
     },
     "ACCESSORY_C_Feather_Hair_TT": {
@@ -578,6 +615,9 @@
       "default": 480
     },
     "ACCESSORY_C_Flower_L_Knitting": {
+      "default": 150
+    },
+    "ACCESSORY_C_Flower_L_Knitting_N": {
       "default": 150
     },
     "ACCESSORY_C_Fluffy_Bakery": {
@@ -672,8 +712,36 @@
     "ACCESSORY_C_GCM_Hair_YL": {
       "default": 150
     },
+    "ACCESSORY_C_GC_Hair_BG": {
+      "default": 150
+    },
+    "ACCESSORY_C_GC_Hair_BL": {
+      "default": 150
+    },
+    "ACCESSORY_C_GC_Hair_CB": {
+      "default": 150
+    },
+    "ACCESSORY_C_GC_Hair_LB": {
+      "default": 150
+    },
     "ACCESSORY_C_GC_Hair_OM": {
       "default": 150
+    },
+    "ACCESSORY_C_GC_Hair_PP": {
+      "default": 150
+    },
+    "ACCESSORY_C_GC_Hair_SV": {
+      "default": 150
+    },
+    "ACCESSORY_C_GC_Hair_WH": {
+      "default": 150
+    },
+    "ACCESSORY_C_GC_Hair_YL": {
+      "default": 150
+    },
+    "ACCESSORY_C_Garm_Baby": {
+      "default": 404,
+      "ignore_riding": true
     },
     "ACCESSORY_C_Gear_Monocle": {
       "default": 200,
@@ -811,6 +879,9 @@
     },
     "ACCESSORY_C_Hill_Wind_Mask": {
       "default": 195
+    },
+    "ACCESSORY_C_Hoppin_Twin_Pigtail_N": {
+      "default": 150
     },
     "ACCESSORY_C_Hopping_Twin_Pigtail": {
       "default": 150
@@ -1038,6 +1109,30 @@
     "ACCESSORY_C_Medium_Wave_BD": {
       "default": 150
     },
+    "ACCESSORY_C_Medium_Wave_BG": {
+      "default": 150
+    },
+    "ACCESSORY_C_Medium_Wave_BL": {
+      "default": 150
+    },
+    "ACCESSORY_C_Medium_Wave_CB": {
+      "default": 150
+    },
+    "ACCESSORY_C_Medium_Wave_LB": {
+      "default": 150
+    },
+    "ACCESSORY_C_Medium_Wave_PP": {
+      "default": 150
+    },
+    "ACCESSORY_C_Medium_Wave_SV": {
+      "default": 150
+    },
+    "ACCESSORY_C_Medium_Wave_WH": {
+      "default": 150
+    },
+    "ACCESSORY_C_Medium_Wave_YL": {
+      "default": 150
+    },
     "ACCESSORY_C_Medjed_Cloth": {
       "default": 194
     },
@@ -1045,6 +1140,9 @@
       "default": 150
     },
     "ACCESSORY_C_Mermaid_Wig": {
+      "default": 150
+    },
+    "ACCESSORY_C_Mermaid_Wig_N": {
       "default": 150
     },
     "ACCESSORY_C_Mermaid_Wig_Peach": {
@@ -1090,6 +1188,13 @@
     },
     "ACCESSORY_C_Neon_Half_Long": {
       "default": 150
+    },
+    "ACCESSORY_C_Nightmare_Rabbit": {
+      "default": 301
+    },
+    "ACCESSORY_C_Nightmare_T_Party": {
+      "default": 403,
+      "ignore_riding": true
     },
     "ACCESSORY_C_Nine_Tail_Fox_Hair": {
       "default": 150
@@ -1421,6 +1526,9 @@
     "ACCESSORY_C_Shih_Tzu_Long": {
       "default": 150
     },
+    "ACCESSORY_C_Shih_Tzu_Long_N": {
+      "default": 150
+    },
     "ACCESSORY_C_Signon_Loop": {
       "default": 150
     },
@@ -1469,6 +1577,9 @@
     "ACCESSORY_C_Snow_Rabbit_Wig": {
       "default": 150
     },
+    "ACCESSORY_C_Snow_Rabbit_Wig_N": {
+      "default": 150
+    },
     "ACCESSORY_C_Snug_Nyar_Hair": {
       "default": 150
     },
@@ -1503,7 +1614,13 @@
     "ACCESSORY_C_Starry_Long_Wave": {
       "default": 150
     },
+    "ACCESSORY_C_Starry_Long_Wave_N": {
+      "default": 150
+    },
     "ACCESSORY_C_Starry_Ribbon_Twin": {
+      "default": 150
+    },
+    "ACCESSORY_C_Starry_Ribbon_Twin_N": {
       "default": 150
     },
     "ACCESSORY_C_Straight_Long_BU": {
@@ -1727,6 +1844,9 @@
     },
     "ACCESSORY_Chatty_Cockatiel": {
       "default": 480
+    },
+    "ACCESSORY_Chrono_Alchemia": {
+      "default": 452
     },
     "ACCESSORY_Clay_Poring_Jar": {
       "default": 450,
@@ -2082,11 +2202,11 @@
     }
   },
   "source": "workspace_assets/official/lub/tb_layer_priority.lub",
-  "source_sha256": "93193d93971d02763f889f04e7ff5c6dc79544a023ff502642a37a381a659d90",
+  "source_sha256": "c05e084eea04e89193d66cabea6c08b16337a1dd321aa0ca4be7ade9e4786551",
   "summary": {
     "direction_overrides": 66,
     "helm_robe": 22,
-    "ignore_riding": 78,
-    "items": 541
+    "ignore_riding": 81,
+    "items": 580
   }
 }

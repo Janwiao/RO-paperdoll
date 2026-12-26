@@ -52086,6 +52086,19 @@
       "detail_url": null,
       "source": "master"
     },
+    "2888": {
+      "id": 2888,
+      "kind": "headgear",
+      "display_name": "C Little Abyss D Bl",
+      "primary_itemid": null,
+      "itemids": [],
+      "names": [],
+      "slots": [],
+      "const": "ACCESSORY_C_Little_Abyss_D_BL",
+      "sprite": "_C_Little_Abyss_D_BL",
+      "detail_url": null,
+      "source": "master"
+    },
     "2889": {
       "id": 2889,
       "kind": "headgear",
@@ -52154,6 +52167,32 @@
       "detail_url": "https://divine-pride.net/database/item/420977",
       "source": "master"
     },
+    "2893": {
+      "id": 2893,
+      "kind": "headgear",
+      "display_name": "Chrono Alchemia",
+      "primary_itemid": null,
+      "itemids": [],
+      "names": [],
+      "slots": [],
+      "const": "ACCESSORY_Chrono_Alchemia",
+      "sprite": "_Chrono_Alchemia",
+      "detail_url": null,
+      "source": "master"
+    },
+    "2894": {
+      "id": 2894,
+      "kind": "headgear",
+      "display_name": "Awakening Grimoire",
+      "primary_itemid": null,
+      "itemids": [],
+      "names": [],
+      "slots": [],
+      "const": "ACCESSORY_Awakening_Grimoire",
+      "sprite": "_Awakening_Grimoire",
+      "detail_url": null,
+      "source": "master"
+    },
     "2895": {
       "id": 2895,
       "kind": "headgear",
@@ -52211,6 +52250,1054 @@
       "slots": [],
       "const": "ACCESSORY_Romantic_Blue_Flower",
       "sprite": "_Romantic_Blue_Flower",
+      "detail_url": null,
+      "source": "master"
+    },
+    "2899": {
+      "id": 2899,
+      "kind": "headgear",
+      "display_name": "C Magaleta Doll Hat",
+      "primary_itemid": null,
+      "itemids": [],
+      "names": [],
+      "slots": [],
+      "const": "ACCESSORY_C_Magaleta_Doll_Hat",
+      "sprite": "_C_Magaleta_Doll_Hat",
+      "detail_url": null,
+      "source": "master"
+    },
+    "2900": {
+      "id": 2900,
+      "kind": "headgear",
+      "display_name": "C Seyren Doll Hat",
+      "primary_itemid": null,
+      "itemids": [],
+      "names": [],
+      "slots": [],
+      "const": "ACCESSORY_C_Seyren_Doll_Hat",
+      "sprite": "_C_Seyren_Doll_Hat",
+      "detail_url": null,
+      "source": "master"
+    },
+    "2901": {
+      "id": 2901,
+      "kind": "headgear",
+      "display_name": "C Shecil Doll Hat",
+      "primary_itemid": null,
+      "itemids": [],
+      "names": [],
+      "slots": [],
+      "const": "ACCESSORY_C_Shecil_Doll_Hat",
+      "sprite": "_C_Shecil_Doll_Hat",
+      "detail_url": null,
+      "source": "master"
+    },
+    "2902": {
+      "id": 2902,
+      "kind": "headgear",
+      "display_name": "C Eremes Doll Hat",
+      "primary_itemid": null,
+      "itemids": [],
+      "names": [],
+      "slots": [],
+      "const": "ACCESSORY_C_Eremes_Doll_Hat",
+      "sprite": "_C_Eremes_Doll_Hat",
+      "detail_url": null,
+      "source": "master"
+    },
+    "2903": {
+      "id": 2903,
+      "kind": "headgear",
+      "display_name": "C Katrinn Doll Hat",
+      "primary_itemid": null,
+      "itemids": [],
+      "names": [],
+      "slots": [],
+      "const": "ACCESSORY_C_Katrinn_Doll_Hat",
+      "sprite": "_C_Katrinn_Doll_Hat",
+      "detail_url": null,
+      "source": "master"
+    },
+    "2904": {
+      "id": 2904,
+      "kind": "headgear",
+      "display_name": "C Harword Doll Hat",
+      "primary_itemid": null,
+      "itemids": [],
+      "names": [],
+      "slots": [],
+      "const": "ACCESSORY_C_Harword_Doll_Hat",
+      "sprite": "_C_Harword_Doll_Hat",
+      "detail_url": null,
+      "source": "master"
+    },
+    "2905": {
+      "id": 2905,
+      "kind": "headgear",
+      "display_name": "C Gamakkun Hat",
+      "primary_itemid": null,
+      "itemids": [],
+      "names": [],
+      "slots": [],
+      "const": "ACCESSORY_C_Gamakkun_Hat",
+      "sprite": "_C_Gamakkun_Hat",
+      "detail_url": null,
+      "source": "master"
+    },
+    "2906": {
+      "id": 2906,
+      "kind": "headgear",
+      "display_name": "C Airy Feather Long Bd",
+      "primary_itemid": null,
+      "itemids": [],
+      "names": [],
+      "slots": [],
+      "const": "ACCESSORY_C_Airy_Feather_Long_BD",
+      "sprite": "_C_Airy_Feather_Long_BD",
+      "detail_url": null,
+      "source": "master"
+    },
+    "2907": {
+      "id": 2907,
+      "kind": "headgear",
+      "display_name": "C Airy Feather Long Rbd",
+      "primary_itemid": null,
+      "itemids": [],
+      "names": [],
+      "slots": [],
+      "const": "ACCESSORY_C_Airy_Feather_Long_RBD",
+      "sprite": "_C_Airy_Feather_Long_RBD",
+      "detail_url": null,
+      "source": "master"
+    },
+    "2908": {
+      "id": 2908,
+      "kind": "headgear",
+      "display_name": "C Airy Feather Long Sv",
+      "primary_itemid": null,
+      "itemids": [],
+      "names": [],
+      "slots": [],
+      "const": "ACCESSORY_C_Airy_Feather_Long_SV",
+      "sprite": "_C_Airy_Feather_Long_SV",
+      "detail_url": null,
+      "source": "master"
+    },
+    "2909": {
+      "id": 2909,
+      "kind": "headgear",
+      "display_name": "C Airy Feather Long Rsv",
+      "primary_itemid": null,
+      "itemids": [],
+      "names": [],
+      "slots": [],
+      "const": "ACCESSORY_C_Airy_Feather_Long_RSV",
+      "sprite": "_C_Airy_Feather_Long_RSV",
+      "detail_url": null,
+      "source": "master"
+    },
+    "2910": {
+      "id": 2910,
+      "kind": "headgear",
+      "display_name": "C Hoppin Twin Pigtail N",
+      "primary_itemid": null,
+      "itemids": [],
+      "names": [],
+      "slots": [],
+      "const": "ACCESSORY_C_Hoppin_Twin_Pigtail_N",
+      "sprite": "_C_Hoppin_Twin_Pigtail_N",
+      "detail_url": null,
+      "source": "master"
+    },
+    "2911": {
+      "id": 2911,
+      "kind": "headgear",
+      "display_name": "C Bell Cat Hair N",
+      "primary_itemid": null,
+      "itemids": [],
+      "names": [],
+      "slots": [],
+      "const": "ACCESSORY_C_Bell_Cat_Hair_N",
+      "sprite": "_C_Bell_Cat_Hair_N",
+      "detail_url": null,
+      "source": "master"
+    },
+    "2912": {
+      "id": 2912,
+      "kind": "headgear",
+      "display_name": "C Starry Long Wave N",
+      "primary_itemid": null,
+      "itemids": [],
+      "names": [],
+      "slots": [],
+      "const": "ACCESSORY_C_Starry_Long_Wave_N",
+      "sprite": "_C_Starry_Long_Wave_N",
+      "detail_url": null,
+      "source": "master"
+    },
+    "2913": {
+      "id": 2913,
+      "kind": "headgear",
+      "display_name": "C Mermaid Wig N",
+      "primary_itemid": null,
+      "itemids": [],
+      "names": [],
+      "slots": [],
+      "const": "ACCESSORY_C_Mermaid_Wig_N",
+      "sprite": "_C_Mermaid_Wig_N",
+      "detail_url": null,
+      "source": "master"
+    },
+    "2914": {
+      "id": 2914,
+      "kind": "headgear",
+      "display_name": "C Flower L Knitting N",
+      "primary_itemid": null,
+      "itemids": [],
+      "names": [],
+      "slots": [],
+      "const": "ACCESSORY_C_Flower_L_Knitting_N",
+      "sprite": "_C_Flower_L_Knitting_N",
+      "detail_url": null,
+      "source": "master"
+    },
+    "2915": {
+      "id": 2915,
+      "kind": "headgear",
+      "display_name": "C Snow Rabbit Wig N",
+      "primary_itemid": null,
+      "itemids": [],
+      "names": [],
+      "slots": [],
+      "const": "ACCESSORY_C_Snow_Rabbit_Wig_N",
+      "sprite": "_C_Snow_Rabbit_Wig_N",
+      "detail_url": null,
+      "source": "master"
+    },
+    "2916": {
+      "id": 2916,
+      "kind": "headgear",
+      "display_name": "C Shih Tzu Long N",
+      "primary_itemid": null,
+      "itemids": [],
+      "names": [],
+      "slots": [],
+      "const": "ACCESSORY_C_Shih_Tzu_Long_N",
+      "sprite": "_C_Shih_Tzu_Long_N",
+      "detail_url": null,
+      "source": "master"
+    },
+    "2917": {
+      "id": 2917,
+      "kind": "headgear",
+      "display_name": "C Starry Ribbon Twin N",
+      "primary_itemid": null,
+      "itemids": [],
+      "names": [],
+      "slots": [],
+      "const": "ACCESSORY_C_Starry_Ribbon_Twin_N",
+      "sprite": "_C_Starry_Ribbon_Twin_N",
+      "detail_url": null,
+      "source": "master"
+    },
+    "2918": {
+      "id": 2918,
+      "kind": "headgear",
+      "display_name": "C Gc Hair Bg",
+      "primary_itemid": null,
+      "itemids": [],
+      "names": [],
+      "slots": [],
+      "const": "ACCESSORY_C_GC_Hair_BG",
+      "sprite": "_C_GC_Hair_BG",
+      "detail_url": null,
+      "source": "master"
+    },
+    "2919": {
+      "id": 2919,
+      "kind": "headgear",
+      "display_name": "C Gc Hair Yl",
+      "primary_itemid": null,
+      "itemids": [],
+      "names": [],
+      "slots": [],
+      "const": "ACCESSORY_C_GC_Hair_YL",
+      "sprite": "_C_GC_Hair_YL",
+      "detail_url": null,
+      "source": "master"
+    },
+    "2920": {
+      "id": 2920,
+      "kind": "headgear",
+      "display_name": "C Gc Hair Cb",
+      "primary_itemid": null,
+      "itemids": [],
+      "names": [],
+      "slots": [],
+      "const": "ACCESSORY_C_GC_Hair_CB",
+      "sprite": "_C_GC_Hair_CB",
+      "detail_url": null,
+      "source": "master"
+    },
+    "2921": {
+      "id": 2921,
+      "kind": "headgear",
+      "display_name": "C Gc Hair Lb",
+      "primary_itemid": null,
+      "itemids": [],
+      "names": [],
+      "slots": [],
+      "const": "ACCESSORY_C_GC_Hair_LB",
+      "sprite": "_C_GC_Hair_LB",
+      "detail_url": null,
+      "source": "master"
+    },
+    "2922": {
+      "id": 2922,
+      "kind": "headgear",
+      "display_name": "C Gc Hair Bl",
+      "primary_itemid": null,
+      "itemids": [],
+      "names": [],
+      "slots": [],
+      "const": "ACCESSORY_C_GC_Hair_BL",
+      "sprite": "_C_GC_Hair_BL",
+      "detail_url": null,
+      "source": "master"
+    },
+    "2923": {
+      "id": 2923,
+      "kind": "headgear",
+      "display_name": "C Gc Hair Sv",
+      "primary_itemid": null,
+      "itemids": [],
+      "names": [],
+      "slots": [],
+      "const": "ACCESSORY_C_GC_Hair_SV",
+      "sprite": "_C_GC_Hair_SV",
+      "detail_url": null,
+      "source": "master"
+    },
+    "2924": {
+      "id": 2924,
+      "kind": "headgear",
+      "display_name": "C Gc Hair Wh",
+      "primary_itemid": null,
+      "itemids": [],
+      "names": [],
+      "slots": [],
+      "const": "ACCESSORY_C_GC_Hair_WH",
+      "sprite": "_C_GC_Hair_WH",
+      "detail_url": null,
+      "source": "master"
+    },
+    "2925": {
+      "id": 2925,
+      "kind": "headgear",
+      "display_name": "C Gc Hair Pp",
+      "primary_itemid": null,
+      "itemids": [],
+      "names": [],
+      "slots": [],
+      "const": "ACCESSORY_C_GC_Hair_PP",
+      "sprite": "_C_GC_Hair_PP",
+      "detail_url": null,
+      "source": "master"
+    },
+    "2926": {
+      "id": 2926,
+      "kind": "headgear",
+      "display_name": "C Medium Wave Bg",
+      "primary_itemid": null,
+      "itemids": [],
+      "names": [],
+      "slots": [],
+      "const": "ACCESSORY_C_Medium_Wave_BG",
+      "sprite": "_C_Medium_Wave_BG",
+      "detail_url": null,
+      "source": "master"
+    },
+    "2927": {
+      "id": 2927,
+      "kind": "headgear",
+      "display_name": "C Medium Wave Yl",
+      "primary_itemid": null,
+      "itemids": [],
+      "names": [],
+      "slots": [],
+      "const": "ACCESSORY_C_Medium_Wave_YL",
+      "sprite": "_C_Medium_Wave_YL",
+      "detail_url": null,
+      "source": "master"
+    },
+    "2928": {
+      "id": 2928,
+      "kind": "headgear",
+      "display_name": "C Medium Wave Cb",
+      "primary_itemid": null,
+      "itemids": [],
+      "names": [],
+      "slots": [],
+      "const": "ACCESSORY_C_Medium_Wave_CB",
+      "sprite": "_C_Medium_Wave_CB",
+      "detail_url": null,
+      "source": "master"
+    },
+    "2929": {
+      "id": 2929,
+      "kind": "headgear",
+      "display_name": "C Medium Wave Lb",
+      "primary_itemid": null,
+      "itemids": [],
+      "names": [],
+      "slots": [],
+      "const": "ACCESSORY_C_Medium_Wave_LB",
+      "sprite": "_C_Medium_Wave_LB",
+      "detail_url": null,
+      "source": "master"
+    },
+    "2930": {
+      "id": 2930,
+      "kind": "headgear",
+      "display_name": "C Medium Wave Bl",
+      "primary_itemid": null,
+      "itemids": [],
+      "names": [],
+      "slots": [],
+      "const": "ACCESSORY_C_Medium_Wave_BL",
+      "sprite": "_C_Medium_Wave_BL",
+      "detail_url": null,
+      "source": "master"
+    },
+    "2931": {
+      "id": 2931,
+      "kind": "headgear",
+      "display_name": "C Medium Wave Sv",
+      "primary_itemid": null,
+      "itemids": [],
+      "names": [],
+      "slots": [],
+      "const": "ACCESSORY_C_Medium_Wave_SV",
+      "sprite": "_C_Medium_Wave_SV",
+      "detail_url": null,
+      "source": "master"
+    },
+    "2932": {
+      "id": 2932,
+      "kind": "headgear",
+      "display_name": "C Medium Wave Wh",
+      "primary_itemid": null,
+      "itemids": [],
+      "names": [],
+      "slots": [],
+      "const": "ACCESSORY_C_Medium_Wave_WH",
+      "sprite": "_C_Medium_Wave_WH",
+      "detail_url": null,
+      "source": "master"
+    },
+    "2933": {
+      "id": 2933,
+      "kind": "headgear",
+      "display_name": "C Medium Wave Pp",
+      "primary_itemid": null,
+      "itemids": [],
+      "names": [],
+      "slots": [],
+      "const": "ACCESSORY_C_Medium_Wave_PP",
+      "sprite": "_C_Medium_Wave_PP",
+      "detail_url": null,
+      "source": "master"
+    },
+    "2934": {
+      "id": 2934,
+      "kind": "headgear",
+      "display_name": "Stall Of Virtues",
+      "primary_itemid": null,
+      "itemids": [],
+      "names": [],
+      "slots": [],
+      "const": "ACCESSORY_Stall_Of_Virtues",
+      "sprite": "_Stall_Of_Virtues",
+      "detail_url": null,
+      "source": "master"
+    },
+    "2935": {
+      "id": 2935,
+      "kind": "headgear",
+      "display_name": "Plantstem Mouth Lt",
+      "primary_itemid": null,
+      "itemids": [],
+      "names": [],
+      "slots": [],
+      "const": "ACCESSORY_PLANTSTEM_MOUTH_LT",
+      "sprite": "_PLANTSTEM_MOUTH_LT",
+      "detail_url": null,
+      "source": "master"
+    },
+    "2936": {
+      "id": 2936,
+      "kind": "headgear",
+      "display_name": "의상 물음표",
+      "primary_itemid": 401629,
+      "itemids": [
+        401629
+      ],
+      "names": [
+        "의상 물음표"
+      ],
+      "slots": [],
+      "const": "ACCESSORY_C_CLB_NOA_SNS_Hook",
+      "sprite": "_C_CLB_NOA_SNS_Hook",
+      "detail_url": "https://www.divine-pride.net/database/item/401629",
+      "source": "master"
+    },
+    "2937": {
+      "id": 2937,
+      "kind": "headgear",
+      "display_name": "의상 좋아요",
+      "primary_itemid": 401630,
+      "itemids": [
+        401630
+      ],
+      "names": [
+        "의상 좋아요"
+      ],
+      "slots": [],
+      "const": "ACCESSORY_C_CLB_NOA_SNS_Like",
+      "sprite": "_C_CLB_NOA_SNS_Like",
+      "detail_url": "https://www.divine-pride.net/database/item/401630",
+      "source": "master"
+    },
+    "2938": {
+      "id": 2938,
+      "kind": "headgear",
+      "display_name": "의상 싫어요",
+      "primary_itemid": 401631,
+      "itemids": [
+        401631
+      ],
+      "names": [
+        "의상 싫어요"
+      ],
+      "slots": [],
+      "const": "ACCESSORY_C_CLB_NOA_SNS_Hate",
+      "sprite": "_C_CLB_NOA_SNS_Hate",
+      "detail_url": "https://www.divine-pride.net/database/item/401631",
+      "source": "master"
+    },
+    "2939": {
+      "id": 2939,
+      "kind": "headgear",
+      "display_name": "의상 구독",
+      "primary_itemid": 401632,
+      "itemids": [
+        401632
+      ],
+      "names": [
+        "의상 구독"
+      ],
+      "slots": [],
+      "const": "ACCESSORY_C_CLB_NOA_SNS_Sub",
+      "sprite": "_C_CLB_NOA_SNS_Sub",
+      "detail_url": "https://www.divine-pride.net/database/item/401632",
+      "source": "master"
+    },
+    "2940": {
+      "id": 2940,
+      "kind": "headgear",
+      "display_name": "의상 알림설정",
+      "primary_itemid": 401633,
+      "itemids": [
+        401633
+      ],
+      "names": [
+        "의상 알림설정"
+      ],
+      "slots": [],
+      "const": "ACCESSORY_C_CLB_NOA_SNS_Bell",
+      "sprite": "_C_CLB_NOA_SNS_Bell",
+      "detail_url": "https://www.divine-pride.net/database/item/401633",
+      "source": "master"
+    },
+    "2941": {
+      "id": 2941,
+      "kind": "headgear",
+      "display_name": "의상 라이브",
+      "primary_itemid": 401634,
+      "itemids": [
+        401634
+      ],
+      "names": [
+        "의상 라이브"
+      ],
+      "slots": [],
+      "const": "ACCESSORY_C_CLB_NOA_SNS_Live",
+      "sprite": "_C_CLB_NOA_SNS_Live",
+      "detail_url": "https://www.divine-pride.net/database/item/401634",
+      "source": "master"
+    },
+    "2942": {
+      "id": 2942,
+      "kind": "headgear",
+      "display_name": "의상 마무리멘트",
+      "primary_itemid": 401635,
+      "itemids": [
+        401635
+      ],
+      "names": [
+        "의상 마무리멘트"
+      ],
+      "slots": [],
+      "const": "ACCESSORY_C_CLB_NOA_SNS_Comment",
+      "sprite": "_C_CLB_NOA_SNS_Comment",
+      "detail_url": "https://www.divine-pride.net/database/item/401635",
+      "source": "master"
+    },
+    "2943": {
+      "id": 2943,
+      "kind": "headgear",
+      "display_name": "Fairy Crown",
+      "primary_itemid": null,
+      "itemids": [],
+      "names": [],
+      "slots": [],
+      "const": "ACCESSORY_Fairy_Crown",
+      "sprite": "_Fairy_Crown",
+      "detail_url": null,
+      "source": "master"
+    },
+    "2944": {
+      "id": 2944,
+      "kind": "headgear",
+      "display_name": "Golden Hind",
+      "primary_itemid": null,
+      "itemids": [],
+      "names": [],
+      "slots": [],
+      "const": "ACCESSORY_Golden_Hind",
+      "sprite": "_Golden_Hind",
+      "detail_url": null,
+      "source": "master"
+    },
+    "2945": {
+      "id": 2945,
+      "kind": "headgear",
+      "display_name": "Piamette Bowtie Blue",
+      "primary_itemid": null,
+      "itemids": [],
+      "names": [],
+      "slots": [],
+      "const": "ACCESSORY_Piamette_BowTie_Blue",
+      "sprite": "_Piamette_BowTie_Blue",
+      "detail_url": null,
+      "source": "master"
+    },
+    "2946": {
+      "id": 2946,
+      "kind": "headgear",
+      "display_name": "Multi Middle",
+      "primary_itemid": null,
+      "itemids": [],
+      "names": [],
+      "slots": [],
+      "const": "ACCESSORY_Multi_Middle",
+      "sprite": "_Multi_Middle",
+      "detail_url": null,
+      "source": "master"
+    },
+    "2947": {
+      "id": 2947,
+      "kind": "headgear",
+      "display_name": "C Cons Of Poison",
+      "primary_itemid": null,
+      "itemids": [],
+      "names": [],
+      "slots": [],
+      "const": "ACCESSORY_C_Cons_Of_Poison",
+      "sprite": "_C_Cons_Of_Poison",
+      "detail_url": null,
+      "source": "master"
+    },
+    "2948": {
+      "id": 2948,
+      "kind": "headgear",
+      "display_name": "C Feather Hair",
+      "primary_itemid": null,
+      "itemids": [],
+      "names": [],
+      "slots": [],
+      "const": "ACCESSORY_C_Feather_Hair",
+      "sprite": "_C_Feather_Hair",
+      "detail_url": null,
+      "source": "master"
+    },
+    "2949": {
+      "id": 2949,
+      "kind": "headgear",
+      "display_name": "C Feather Hair Bdp",
+      "primary_itemid": null,
+      "itemids": [],
+      "names": [],
+      "slots": [],
+      "const": "ACCESSORY_C_Feather_Hair_BDP",
+      "sprite": "_C_Feather_Hair_BDP",
+      "detail_url": null,
+      "source": "master"
+    },
+    "2950": {
+      "id": 2950,
+      "kind": "headgear",
+      "display_name": "C Blink Eyes Holynight",
+      "primary_itemid": null,
+      "itemids": [],
+      "names": [],
+      "slots": [],
+      "const": "ACCESSORY_C_Blink_Eyes_Holynight",
+      "sprite": "_C_Blink_Eyes_Holynight",
+      "detail_url": null,
+      "source": "master"
+    },
+    "2951": {
+      "id": 2951,
+      "kind": "headgear",
+      "display_name": "C Clb Riko",
+      "primary_itemid": null,
+      "itemids": [],
+      "names": [],
+      "slots": [],
+      "const": "ACCESSORY_C_CLB_Riko",
+      "sprite": "_C_CLB_Riko",
+      "detail_url": null,
+      "source": "master"
+    },
+    "2952": {
+      "id": 2952,
+      "kind": "headgear",
+      "display_name": "C Clb Vera",
+      "primary_itemid": null,
+      "itemids": [],
+      "names": [],
+      "slots": [],
+      "const": "ACCESSORY_C_CLB_Vera",
+      "sprite": "_C_CLB_Vera",
+      "detail_url": null,
+      "source": "master"
+    },
+    "2953": {
+      "id": 2953,
+      "kind": "headgear",
+      "display_name": "C Clb Dice Rose",
+      "primary_itemid": null,
+      "itemids": [],
+      "names": [],
+      "slots": [],
+      "const": "ACCESSORY_C_CLB_Dice_Rose",
+      "sprite": "_C_CLB_Dice_Rose",
+      "detail_url": null,
+      "source": "master"
+    },
+    "2954": {
+      "id": 2954,
+      "kind": "headgear",
+      "display_name": "True Gold Mask",
+      "primary_itemid": null,
+      "itemids": [],
+      "names": [],
+      "slots": [],
+      "const": "ACCESSORY_True_Gold_Mask",
+      "sprite": "_True_Gold_Mask",
+      "detail_url": null,
+      "source": "master"
+    },
+    "2955": {
+      "id": 2955,
+      "kind": "headgear",
+      "display_name": "의상 바쁜 루돌프",
+      "primary_itemid": 421065,
+      "itemids": [
+        421065
+      ],
+      "names": [
+        "의상 바쁜 루돌프"
+      ],
+      "slots": [],
+      "const": "ACCESSORY_C_Busy_Rudolph",
+      "sprite": "_C_Busy_Rudolph",
+      "detail_url": "https://www.divine-pride.net/database/item/421065",
+      "source": "master"
+    },
+    "2956": {
+      "id": 2956,
+      "kind": "headgear",
+      "display_name": "의상 아늑한 벽난로",
+      "primary_itemid": 421066,
+      "itemids": [
+        421066
+      ],
+      "names": [
+        "의상 아늑한 벽난로"
+      ],
+      "slots": [],
+      "const": "ACCESSORY_C_Cozy_Fireplace",
+      "sprite": "_C_Cozy_Fireplace",
+      "detail_url": "https://www.divine-pride.net/database/item/421066",
+      "source": "master"
+    },
+    "2957": {
+      "id": 2957,
+      "kind": "headgear",
+      "display_name": "Costume Bouncy Snowring",
+      "primary_itemid": 401678,
+      "itemids": [
+        401678
+      ],
+      "names": [
+        "Costume Bouncy Snowring"
+      ],
+      "slots": [],
+      "const": "ACCESSORY_C_Bouncy_Snowring",
+      "sprite": "_C_Bouncy_Snowring",
+      "detail_url": "https://www.divine-pride.net/database/item/401678",
+      "source": "master"
+    },
+    "2958": {
+      "id": 2958,
+      "kind": "headgear",
+      "display_name": "의상 하티베베",
+      "primary_itemid": 410790,
+      "itemids": [
+        410790
+      ],
+      "names": [
+        "의상 하티베베"
+      ],
+      "slots": [],
+      "const": "ACCESSORY_C_Garm_Baby",
+      "sprite": "_C_Garm_Baby",
+      "detail_url": "https://www.divine-pride.net/database/item/410790",
+      "source": "master"
+    },
+    "2959": {
+      "id": 2959,
+      "kind": "headgear",
+      "display_name": "의상 악령의 실 장갑",
+      "primary_itemid": 410791,
+      "itemids": [
+        410791
+      ],
+      "names": [
+        "의상 악령의 실 장갑"
+      ],
+      "slots": [],
+      "const": "ACCESSORY_C_Evilspirit_Gloves",
+      "sprite": "_C_Evilspirit_Gloves",
+      "detail_url": "https://www.divine-pride.net/database/item/410791",
+      "source": "master"
+    },
+    "2960": {
+      "id": 2960,
+      "kind": "headgear",
+      "display_name": "의상 셀린느 롱",
+      "primary_itemid": 401679,
+      "itemids": [
+        401679
+      ],
+      "names": [
+        "의상 셀린느 롱"
+      ],
+      "slots": [],
+      "const": "ACCESSORY_C_Celine_Long_Hair",
+      "sprite": "_C_Celine_Long_Hair",
+      "detail_url": "https://www.divine-pride.net/database/item/401679",
+      "source": "master"
+    },
+    "2961": {
+      "id": 2961,
+      "kind": "headgear",
+      "display_name": "의상 나이트메어 티 파티",
+      "primary_itemid": 421067,
+      "itemids": [
+        421067
+      ],
+      "names": [
+        "의상 나이트메어 티 파티"
+      ],
+      "slots": [],
+      "const": "ACCESSORY_C_Nightmare_T_Party",
+      "sprite": "_C_Nightmare_T_Party",
+      "detail_url": "https://www.divine-pride.net/database/item/421067",
+      "source": "master"
+    },
+    "2962": {
+      "id": 2962,
+      "kind": "headgear",
+      "display_name": "Red Rose Princess",
+      "primary_itemid": null,
+      "itemids": [],
+      "names": [],
+      "slots": [],
+      "const": "ACCESSORY_Red_Rose_Princess",
+      "sprite": "_Red_Rose_Princess",
+      "detail_url": null,
+      "source": "master"
+    },
+    "2963": {
+      "id": 2963,
+      "kind": "headgear",
+      "display_name": "C Nemophila Fox Long",
+      "primary_itemid": null,
+      "itemids": [],
+      "names": [],
+      "slots": [],
+      "const": "ACCESSORY_C_Nemophila_Fox_Long",
+      "sprite": "_C_Nemophila_Fox_Long",
+      "detail_url": null,
+      "source": "master"
+    },
+    "2964": {
+      "id": 2964,
+      "kind": "headgear",
+      "display_name": "C Nemophila Fox Long N",
+      "primary_itemid": null,
+      "itemids": [],
+      "names": [],
+      "slots": [],
+      "const": "ACCESSORY_C_Nemophila_Fox_Long_N",
+      "sprite": "_C_Nemophila_Fox_Long_N",
+      "detail_url": null,
+      "source": "master"
+    },
+    "2965": {
+      "id": 2965,
+      "kind": "headgear",
+      "display_name": "C Copo",
+      "primary_itemid": null,
+      "itemids": [],
+      "names": [],
+      "slots": [],
+      "const": "ACCESSORY_C_Copo",
+      "sprite": "_C_Copo",
+      "detail_url": null,
+      "source": "master"
+    },
+    "2966": {
+      "id": 2966,
+      "kind": "headgear",
+      "display_name": "C Moonlight Divinity",
+      "primary_itemid": null,
+      "itemids": [],
+      "names": [],
+      "slots": [],
+      "const": "ACCESSORY_C_Moonlight_Divinity",
+      "sprite": "_C_Moonlight_Divinity",
+      "detail_url": null,
+      "source": "master"
+    },
+    "2967": {
+      "id": 2967,
+      "kind": "headgear",
+      "display_name": "C Oath Divinity",
+      "primary_itemid": null,
+      "itemids": [],
+      "names": [],
+      "slots": [],
+      "const": "ACCESSORY_C_Oath_Divinity",
+      "sprite": "_C_Oath_Divinity",
+      "detail_url": null,
+      "source": "master"
+    },
+    "2968": {
+      "id": 2968,
+      "kind": "headgear",
+      "display_name": "C Lunaticmuffler Pink",
+      "primary_itemid": null,
+      "itemids": [],
+      "names": [],
+      "slots": [],
+      "const": "ACCESSORY_C_LunaticMuffler_Pink",
+      "sprite": "_C_LunaticMuffler_Pink",
+      "detail_url": null,
+      "source": "master"
+    },
+    "2969": {
+      "id": 2969,
+      "kind": "headgear",
+      "display_name": "의상 나이트메어 래빗",
+      "primary_itemid": 410801,
+      "itemids": [
+        410801
+      ],
+      "names": [
+        "의상 나이트메어 래빗"
+      ],
+      "slots": [],
+      "const": "ACCESSORY_C_Nightmare_Rabbit",
+      "sprite": "_C_Nightmare_Rabbit",
+      "detail_url": "https://www.divine-pride.net/database/item/410801",
+      "source": "master"
+    },
+    "2970": {
+      "id": 2970,
+      "kind": "headgear",
+      "display_name": "Atque Poenitentia Bl",
+      "primary_itemid": null,
+      "itemids": [],
+      "names": [],
+      "slots": [],
+      "const": "ACCESSORY_Atque_Poenitentia_BL",
+      "sprite": "_Atque_Poenitentia_BL",
+      "detail_url": null,
+      "source": "master"
+    },
+    "2971": {
+      "id": 2971,
+      "kind": "headgear",
+      "display_name": "C Iwin Cape",
+      "primary_itemid": null,
+      "itemids": [],
+      "names": [],
+      "slots": [],
+      "const": "ACCESSORY_C_Iwin_Cape",
+      "sprite": "_C_Iwin_Cape",
+      "detail_url": null,
+      "source": "master"
+    },
+    "2972": {
+      "id": 2972,
+      "kind": "headgear",
+      "display_name": "C Arrow Apple",
+      "primary_itemid": null,
+      "itemids": [],
+      "names": [],
+      "slots": [],
+      "const": "ACCESSORY_C_Arrow_Apple",
+      "sprite": "_C_Arrow_Apple",
+      "detail_url": null,
+      "source": "master"
+    },
+    "2973": {
+      "id": 2973,
+      "kind": "headgear",
+      "display_name": "C Arrow Twin Tail W",
+      "primary_itemid": null,
+      "itemids": [],
+      "names": [],
+      "slots": [],
+      "const": "ACCESSORY_C_Arrow_Twin_Tail_W",
+      "sprite": "_C_Arrow_Twin_Tail_W",
+      "detail_url": null,
+      "source": "master"
+    },
+    "2974": {
+      "id": 2974,
+      "kind": "headgear",
+      "display_name": "C Arrow Twin Tail R",
+      "primary_itemid": null,
+      "itemids": [],
+      "names": [],
+      "slots": [],
+      "const": "ACCESSORY_C_Arrow_Twin_Tail_R",
+      "sprite": "_C_Arrow_Twin_Tail_R",
       "detail_url": null,
       "source": "master"
     }
@@ -58266,6 +59353,51 @@
       "detail_url": "https://divine-pride.net/database/item/480942",
       "source": "master"
     },
+    "335": {
+      "id": 335,
+      "kind": "cape",
+      "display_name": "Robe Wing Of Angel Move Lb",
+      "primary_itemid": null,
+      "itemids": [],
+      "names": [],
+      "slots": [
+        "披肩"
+      ],
+      "const": "ROBE_Wing_Of_Angel_Move_LB",
+      "sprite": "Wing_Of_Angel_Move_LB",
+      "detail_url": null,
+      "source": "master"
+    },
+    "336": {
+      "id": 336,
+      "kind": "cape",
+      "display_name": "Robe Victor Caeli Aura",
+      "primary_itemid": null,
+      "itemids": [],
+      "names": [],
+      "slots": [
+        "披肩"
+      ],
+      "const": "ROBE_Victor_Caeli_Aura",
+      "sprite": "Victor_Caeli_Aura",
+      "detail_url": null,
+      "source": "master"
+    },
+    "337": {
+      "id": 337,
+      "kind": "cape",
+      "display_name": "Robe C Iwin Doll",
+      "primary_itemid": null,
+      "itemids": [],
+      "names": [],
+      "slots": [
+        "披肩"
+      ],
+      "const": "ROBE_C_Iwin_Doll",
+      "sprite": "C_Iwin_Doll",
+      "detail_url": null,
+      "source": "master"
+    },
     "338": {
       "id": 338,
       "kind": "cape",
@@ -58278,6 +59410,123 @@
       ],
       "const": "ROBE_Nox_Gratia",
       "sprite": "Nox_Gratia",
+      "detail_url": null,
+      "source": "master"
+    },
+    "339": {
+      "id": 339,
+      "kind": "cape",
+      "display_name": "Robe C Rsx Chain Arm",
+      "primary_itemid": null,
+      "itemids": [],
+      "names": [],
+      "slots": [
+        "披肩"
+      ],
+      "const": "ROBE_C_RSX_Chain_Arm",
+      "sprite": "C_RSX_Chain_Arm",
+      "detail_url": null,
+      "source": "master"
+    },
+    "340": {
+      "id": 340,
+      "kind": "cape",
+      "display_name": "의상 노튜브",
+      "primary_itemid": 480998,
+      "itemids": [
+        480998
+      ],
+      "names": [
+        "의상 노튜브"
+      ],
+      "slots": [
+        "披肩"
+      ],
+      "const": "ROBE_C_CLB_NOA_Tube",
+      "sprite": "C_CLB_NOA_Tube",
+      "detail_url": "https://www.divine-pride.net/database/item/480998",
+      "source": "master"
+    },
+    "341": {
+      "id": 341,
+      "kind": "cape",
+      "display_name": "Robe C Holynight Bell",
+      "primary_itemid": null,
+      "itemids": [],
+      "names": [],
+      "slots": [
+        "披肩"
+      ],
+      "const": "ROBE_C_Holynight_Bell",
+      "sprite": "C_Holynight_Bell",
+      "detail_url": null,
+      "source": "master"
+    },
+    "342": {
+      "id": 342,
+      "kind": "cape",
+      "display_name": "Costume Holiday Stockings",
+      "primary_itemid": 481026,
+      "itemids": [
+        481026
+      ],
+      "names": [
+        "Costume Holiday Stockings"
+      ],
+      "slots": [
+        "披肩"
+      ],
+      "const": "ROBE_C_Holiday_Stockings",
+      "sprite": "C_Holiday_Stockings",
+      "detail_url": "https://www.divine-pride.net/database/item/481026",
+      "source": "master"
+    },
+    "343": {
+      "id": 343,
+      "kind": "cape",
+      "display_name": "의상 노블 크로스",
+      "primary_itemid": 481027,
+      "itemids": [
+        481027
+      ],
+      "names": [
+        "의상 노블 크로스"
+      ],
+      "slots": [
+        "披肩"
+      ],
+      "const": "ROBE_C_Noble_Cross",
+      "sprite": "C_Noble_Cross",
+      "detail_url": "https://www.divine-pride.net/database/item/481027",
+      "source": "master"
+    },
+    "344": {
+      "id": 344,
+      "kind": "cape",
+      "display_name": "Robe C Snow Globe Wand",
+      "primary_itemid": null,
+      "itemids": [],
+      "names": [],
+      "slots": [
+        "披肩"
+      ],
+      "const": "ROBE_C_Snow_Globe_Wand",
+      "sprite": "C_Snow_Globe_Wand",
+      "detail_url": null,
+      "source": "master"
+    },
+    "345": {
+      "id": 345,
+      "kind": "cape",
+      "display_name": "Robe C Jp Test Robe",
+      "primary_itemid": null,
+      "itemids": [],
+      "names": [],
+      "slots": [
+        "披肩"
+      ],
+      "const": "ROBE_C_JP_TEST_ROBE",
+      "sprite": "C_JP_TEST_ROBE",
       "detail_url": null,
       "source": "master"
     }

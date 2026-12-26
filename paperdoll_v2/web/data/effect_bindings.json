@@ -370,10 +370,16 @@
           "render_before_character": true,
           "attached_to_head": false,
           "ignore_riding": false,
-          "runtime": {},
+          "runtime": {
+            "source_fps": 60,
+            "source_frames": 121,
+            "frame_count": 61,
+            "frame_ms": 33,
+            "composite": "source-over"
+          },
           "asset": {
             "female": "assets/hateffects/female/292.png",
-            "male": "assets/hateffects/male/292.png"
+            "male": "assets/hateffects/female/292.png"
           }
         }
       ]
@@ -1190,6 +1196,33 @@
         }
       ]
     },
+    "2345": {
+      "item_id": 2345,
+      "item_const": "ACCESSORY_C_1st_Evt_Balloon_MSP",
+      "effects": [
+        {
+          "id": 182,
+          "const": "HAT_EF_C_1st_Evt_Balloon_MSP",
+          "resource_file": "efst_C_1st_Evt_Balloon_MSP\\\\ggh1st.str",
+          "hat_effect_pos": -13.0,
+          "hat_effect_pos_x": 0.0,
+          "render_before_character": false,
+          "attached_to_head": false,
+          "ignore_riding": false,
+          "runtime": {
+            "source_fps": 60,
+            "source_frames": 197,
+            "frame_count": 99,
+            "frame_ms": 33,
+            "composite": "source-over"
+          },
+          "asset": {
+            "female": "assets/hateffects/female/182.png",
+            "male": "assets/hateffects/female/182.png"
+          }
+        }
+      ]
+    },
     "2396": {
       "item_id": 2396,
       "item_const": "ACCESSORY_C_Consecrate_F_Aureola",
@@ -1203,10 +1236,16 @@
           "render_before_character": true,
           "attached_to_head": false,
           "ignore_riding": false,
-          "runtime": {},
+          "runtime": {
+            "source_fps": 60,
+            "source_frames": 81,
+            "frame_count": 41,
+            "frame_ms": 33,
+            "composite": "source-over"
+          },
           "asset": {
             "female": "assets/hateffects/female/192.png",
-            "male": "assets/hateffects/male/192.png"
+            "male": "assets/hateffects/female/192.png"
           }
         }
       ]
